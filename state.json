@@ -19,9 +19,9 @@
       "datum": "01.12.2026",
       "karten": {
         "Sitz Kat2": 0,
-        "Sitz Kat3": 2,
+        "Sitz Kat3": 0,
         "Sitz Kat4": 0,
-        "Steh Kat5": 1,
+        "Steh Kat5": 0,
         "nur Bus": 8
       },
       "liga": "DFB",
@@ -35,7 +35,7 @@
         "Sitz Kat2": 0,
         "Sitz Kat3": 0,
         "Sitz Kat4": 0,
-        "Steh Kat5": 1,
+        "Steh Kat5": 3,
         "nur Bus": 9
       },
       "liga": "BL",
