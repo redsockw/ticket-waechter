@@ -30,15 +30,15 @@
     },
     "nr547": {
       "begegnung": "FC Bayern - Real Betis",
-      "datum": "21.01.2027",
+      "datum": "27.01.2027",
       "karten": {
         "Sitz Kat2": 0,
-        "Sitz Kat3": 24,
+        "Sitz Kat3": 23,
         "Sitz Kat4": 0,
-        "Steh Kat5": 16,
+        "Steh Kat5": 10,
         "nur Bus": 10
       },
-      "liga": "BL",
+      "liga": "CL",
       "link": "https://www.wredsocks.de/hiv/kartenkauf.php?nr=547",
       "ort": "Heim"
     }
