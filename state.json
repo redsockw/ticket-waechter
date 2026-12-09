@@ -1,19 +1,5 @@
 {
   "spiele": {
-    "nr542": {
-      "begegnung": "FC Bayern - SK Slavia Praha",
-      "datum": "08.12.2026",
-      "karten": {
-        "Sitz Kat2": 0,
-        "Sitz Kat3": 0,
-        "Sitz Kat4": 0,
-        "Steh Kat5": 0,
-        "nur Bus": 4
-      },
-      "liga": "CL",
-      "link": "https://www.wredsocks.de/hiv/kartenkauf.php?nr=542",
-      "ort": "Heim"
-    },
     "nr546": {
       "begegnung": "FC Bayern - Werder Bremen",
       "datum": "18.12.2026",
