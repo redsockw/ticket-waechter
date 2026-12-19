@@ -1,33 +1,5 @@
 {
   "spiele": {
-    "18.12.2026|FC Bayern - Werder Bremen": {
-      "begegnung": "FC Bayern - Werder Bremen",
-      "datum": "18.12.2026",
-      "karten": {
-        "Sitz Kat2": 0,
-        "Sitz Kat3": 0,
-        "Sitz Kat4": 0,
-        "Steh Kat5": 0,
-        "nur Bus": 0
-      },
-      "liga": "BL",
-      "link": null,
-      "ort": "Heim"
-    },
-    "nr546": {
-      "begegnung": "FC Bayern - Werder Bremen",
-      "datum": "18.12.2026",
-      "karten": {
-        "Sitz Kat2": 0,
-        "Sitz Kat3": 0,
-        "Sitz Kat4": 0,
-        "Steh Kat5": 0,
-        "nur Bus": 2
-      },
-      "liga": "BL",
-      "link": "https://www.wredsocks.de/hiv/kartenkauf.php?nr=546",
-      "ort": "Heim"
-    },
     "nr547": {
       "begegnung": "FC Bayern - Real Betis",
       "datum": "27.01.2027",
